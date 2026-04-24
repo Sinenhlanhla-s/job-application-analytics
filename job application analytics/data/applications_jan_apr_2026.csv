@@ -1,46 +1,46 @@
 company,role,industry,date_applied,status,response_time_days
-Capitec,Intern,Entertainment,2026-03-18,Pending,
-MTN,Marketing Intern,Retail,2026-01-01,Interview,4
-Takealot,Marketing Intern,Consulting,2026-01-26,Rejected,13
-Microsoft,Intern,FMCG,2026-01-28,Rejected,10
-Accenture,Marketing Intern,Energy,2026-04-21,Pending,
-Vodacom,Graduate Program,FMCG,2026-03-31,Rejected,9
+Capitec,Intern,Banking,2026-03-18,Pending,
+MTN,Marketing Intern,Telecommunication,2026-01-01,Interview,4
+Takealot,Marketing Intern,E-commerce,2026-01-26,Rejected,13
+Microsoft,Intern,Technology,2026-01-28,Rejected,10
+Accenture,Marketing Intern,Consulting,2026-04-21,Pending,
+Vodacom,Graduate Program,Telecommunication,2026-03-31,Rejected,9
 Discovery,Intern,Insurance,2026-02-06,Rejected,3
-Microsoft,Marketing Intern,E-commerce,2026-02-04,Rejected,9
-EY,Graduate Program,FMCG,2026-04-13,Interview,5
-MTN,Marketing Intern,Consulting,2026-02-16,Interview,4
-EY,Intern,Retail,2026-02-04,Interview,6
-Airbnb,Intern,Entertainment,2026-02-15,Interview,9
-Airbnb,Intern,FMCG,2026-01-11,Interview,13
+Microsoft,Marketing Intern,Technology,2026-02-04,Rejected,9
+EY,Graduate Program,Consulting,2026-04-13,Interview,5
+MTN,Marketing Intern,Telecommunication,2026-02-16,Interview,4
+EY,Intern,Consulting,2026-02-04,Interview,6
+Airbnb,Intern,Hospitality,2026-02-15,Interview,9
+Airbnb,Intern,Hospitality,2026-01-11,Interview,13
 Accenture,Marketing Intern,Consulting,2026-02-26,Pending,
-Coca-Cola,Intern,Hospitality,2026-03-29,Rejected,5
-Google,Graduate Program,Entertainment,2026-03-04,Pending,
+Coca-Cola,Intern,FMCG,2026-03-29,Rejected,5
+Google,Graduate Program,Technology,2026-03-04,Pending,
 Spotify,Intern,Technology,2026-04-19,Interview,9
-Engen,Graduate Program,Telecommunications,2026-04-17,Rejected,10
-Shell,Graduate Program,E-commerce,2026-01-06,Rejected,12
-Coca-Cola,Graduate Program,Energy,2026-01-22,Rejected,10
-MTN,Intern,Banking,2026-03-25,Rejected,13
-Amazon,Intern,Banking,2026-03-13,Interview,14
-Shell,Marketing Intern,Technology,2026-04-14,Rejected,5
-Booking.com,Intern,Entertainment,2026-02-16,Pending,
-Vodacom,Intern,Retail,2026-01-22,Rejected,13
-Amazon,Intern,Banking,2026-03-16,Rejected,10
-Spotify,Graduate Program,Energy,2026-01-23,Interview,6
-Tiger Brands,Marketing Intern,E-commerce,2026-01-21,Rejected,13
-Coca-Cola,Intern,Entertainment,2026-02-03,Rejected,10
-Takealot,Marketing Intern,Technology,2026-04-10,Pending,
-Airbnb,Graduate Program,FMCG,2026-01-23,Pending,
-Spotify,Graduate Program,Insurance,2026-03-24,Pending,
-MTN,Graduate Program,Consulting,2026-01-28,Rejected,14
-Accenture,Marketing Intern,Hospitality,2026-04-21,Interview,13
+Engen,Graduate Program,Energy,2026-04-17,Rejected,10
+Shell,Graduate Program,Energy,2026-01-06,Rejected,12
+Coca-Cola,Graduate Program,FMCG,2026-01-22,Rejected,10
+MTN,Intern,Telecommunication,2026-03-25,Rejected,13
+Amazon,Intern,E-commerce,2026-03-13,Interview,14
+Shell,Marketing Intern,Energy,2026-04-14,Rejected,5
+Booking.com,Intern,Hospitality,2026-02-16,Pending,
+Vodacom,Intern,Telecommunication,2026-01-22,Rejected,13
+Amazon,Intern,E-commerce,2026-03-16,Rejected,10
+Spotify,Graduate Program,Technology,2026-01-23,Interview,6
+Tiger Brands,Marketing Intern,FMCG,2026-01-21,Rejected,13
+Coca-Cola,Intern,FMCG,2026-02-03,Rejected,10
+Takealot,Marketing Intern,E-commerce,2026-04-10,Pending,
+Airbnb,Graduate Program,Hospitality,2026-01-23,Pending,
+Spotify,Graduate Program,Technology,2026-03-24,Pending,
+MTN,Graduate Program,Telecommunication,2026-01-28,Rejected,14
+Accenture,Marketing Intern,Consulting,2026-04-21,Interview,13
 Netflix,Marketing Intern,Entertainment,2026-04-06,Rejected,4
-Tiger Brands,Graduate Program,Consulting,2026-04-01,Rejected,12
-Takealot,Intern,Telecommunications,2026-01-07,Rejected,11
-Netflix,Graduate Program,Insurance,2026-01-22,Rejected,8
-Engen,Graduate Program,Hospitality,2026-04-09,Interview,11
-FNB,Intern,E-commerce,2026-03-18,Rejected,3
-Coca-Cola,Marketing Intern,Banking,2026-01-29,Rejected,7
-FNB,Marketing Intern,Insurance,2026-01-24,Interview,14
-Deloitte,Marketing Intern,Insurance,2026-01-15,Rejected,5
-Capitec,Marketing Intern,Hospitality,2026-04-05,Interview,7
-Amazon,Graduate Program,Consulting,2026-01-09,Rejected,6
+Tiger Brands,Graduate Program,FMCG,2026-04-01,Rejected,12
+Takealot,Intern,E-commerce,2026-01-07,Rejected,11
+Netflix,Graduate Program,Entertainment,2026-01-22,Rejected,8
+Engen,Graduate Program,Energy,2026-04-09,Interview,11
+FNB,Intern,Banking,2026-03-18,Rejected,3
+Coca-Cola,Marketing Intern,FMCG,2026-01-29,Rejected,7
+FNB,Marketing Intern,Banking,2026-01-24,Interview,14
+Deloitte,Marketing Intern,Consulting,2026-01-15,Rejected,5
+Capitec,Marketing Intern,Banking,2026-04-05,Interview,7
+Amazon,Graduate Program,E-commerce,2026-01-09,Rejected,6
